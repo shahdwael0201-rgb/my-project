@@ -15,3 +15,11 @@ Open [index.html](index.html) in any mobile or desktop browser to play.
   - Earn **Close Call** bonuses for grazing hazards.
 - **Gradual Difficulty & Biomes:** Smoothly transitions across 5 sky themes (*Dawn Horizon*, *Solar Dusk*, *Twilight Rift*, *Aurora Sky*, *Starlight Core*) as your level increases.
 - **Persistence & Performance:** Local best score and mute preference saved via `localStorage` (with safe offline fallbacks), DPR capped at `2`, and layered vector rendering without heavy GPU blur filters for smooth play on low-end and mid-range Android devices.
+
+## Android APK
+A ready-to-install, signed, offline Android APK is included at [stardrift.apk](stardrift.apk) (`~70 KB`, package `com.stardrift.game`, Android 7.0+ / API 24–35).
+
+- **Install:** Download `stardrift.apk` on your Android phone, open it, and allow "Install unknown apps" if prompted.
+- **Features:** Fullscreen immersive mode with cutout/notch support, portrait lock, hardware-accelerated WebView, local storage persistence for high scores, Android back-button pause handling, adaptive app icon, and zero internet permission required.
+- **Rebuild after editing `index.html`:** Run `./build-apk.sh` (requires Android SDK 35 + build-tools 35.0.0 + JDK 17).
+
